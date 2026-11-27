@@ -14,3 +14,9 @@ __pycache__/
 
 # IDE settings
 .vscode/
+
+# Ignore all joblib files
+*.joblib
+
+# Ignore all pickle files
+*.pickle
