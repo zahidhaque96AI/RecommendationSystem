@@ -15,8 +15,6 @@ __pycache__/
 # IDE settings
 .vscode/
 
-# Ignore all joblib files
-*.joblib
-
-# Ignore all pickle files
-*.pickle
+# Movie Recommendation System generated data
+Movie Recommendation System/movie.pickle
+Movie Recommendation System/similarity.joblib
